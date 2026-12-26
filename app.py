@@ -22,11 +22,11 @@ from reportlab.graphics.charts.barcharts import VerticalBarChart
 from reportlab.graphics.charts.textlabels import Label
 from xml.sax.saxutils import escape
 # =========================================================
-# SEJARAH BEAT AI - Versi individu dengan dashboard animasi
+# MIND BEAT AI - Versi individu dengan dashboard animasi
 # =========================================================
 
 st.set_page_config(
-    page_title="SEJARAH BEAT AI",
+    page_title="MIND BEAT AI",
     page_icon="🎵",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -447,7 +447,7 @@ def bina_graf_pdf(tajuk, label_data, nilai_data, maksimum):
 def paparan_hero():
     st.markdown("""
     <div class="hero">
-      <h1>SEJARAH BEAT AI</h1>
+      <h1>MIND BEAT AI</h1>
       <p>✦ Meneroka Tamadun Dunia Melalui Irama ✦</p>
       <p style="font-size:.82rem;letter-spacing:2px;">BELAJAR • BERKARYA • MENILAI</p>
     </div>
@@ -498,7 +498,7 @@ def paparan_nota(nama):
 
 paparan_hero()
 with st.sidebar:
-    st.markdown("## 🎵 SEJARAH BEAT AI")
+    st.markdown("## 🎵 MIND BEAT AI")
     peranan = st.radio("Pilih ruang", ["Murid", "Guru"], horizontal=False)
     st.markdown("---")
     st.caption("Platform pembelajaran sejarah berasaskan kreativiti dan kecerdasan buatan.")
@@ -1032,7 +1032,7 @@ Pulangkan JSON sahaja dengan struktur:
 
  
 
-        laporan = f"""SEJARAH BEAT AI - LAPORAN PENILAIAN
+        laporan = f"""MIND BEAT AI - LAPORAN PENILAIAN
 Nama murid: {r['nama']}
 Kelas: {r['kelas']}
 Tamadun: {r['tamadun']}
@@ -1182,7 +1182,7 @@ CADANGAN:
                     x + 255, atas - 15, nilai
                 )
 
-            teks("SEJARAH BEAT AI", 82, 8)
+            teks("MIND BEAT AI", 82, 8)
 
             c.showPage()
             c.save()
@@ -1676,7 +1676,7 @@ else:
             st.download_button(
                 "⬇️ Muat turun semua rekod individu (CSV)",
                 csv,
-                file_name="rekod_sejarah_beat_ai.csv",
+                file_name="rekod_mind_beat_ai.csv",
                 mime="text/csv"
             )
 
@@ -1719,7 +1719,7 @@ else:
 
             kandungan.append(
                 Paragraph(
-                    "<b>LAPORAN ANALITIK SEJARAH BEAT AI</b>",
+                    "<b>LAPORAN ANALITIK MIND BEAT AI</b>",
                     gaya["Title"]
                 )
             )
@@ -1889,11 +1889,11 @@ else:
             st.download_button(
                 "⬇️ Muat Turun Laporan Analitik PDF",
                 data=buffer_pdf.getvalue(),
-                file_name="Laporan_Analitik_Sejarah_Beat_AI.pdf",
+                file_name="Laporan_Analitik_Mind_Beat_AI.pdf",
                 mime="application/pdf"
             )                  
     elif kata_laluan:
         st.error("Kata laluan tidak tepat.")
 
 st.markdown("---")
-st.markdown("<div style='text-align:center;color:#806442;font-size:.82rem'>SEJARAH BEAT AI · Pembelajaran Sejarah secara kreatif dan bertanggungjawab</div>", unsafe_allow_html=True)
+st.markdown("<div style='text-align:center;color:#806442;font-size:.82rem'>MIND BEAT AI · Pembelajaran Sejarah secara kreatif dan bertanggungjawab</div>", unsafe_allow_html=True)
